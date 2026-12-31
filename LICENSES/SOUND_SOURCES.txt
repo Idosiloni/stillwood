@@ -1,0 +1,15 @@
+SOUNDS IN STILLWOOD
+
+All recordings were cut, filtered and balanced for the game.
+
+BigSoundBank, recorded by Joseph Sardin
+https://bigsoundbank.com   Licence: https://bigsoundbank.com/droit.html (CC0)
+Sound numbers: s0137 s0221 s0321 s0493 s0705 s0840 s0864 s0904 s1020 s1022
+               s1104 s1137 s1290 s1299 s1529 s1929 s2195 s2715 s2891 s3453
+
+Internet Archive, "Red Library: Guns Misc", USC sound effect archive, tapes provided by Craig Smith
+https://archive.org/details/Red_Library_Guns_Misc
+Licence stated there: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  R11-59 Rifle Shot
+  R12-09 Rifle Shots, Natural Reverb
+  R11-50 Cocking Rifle
