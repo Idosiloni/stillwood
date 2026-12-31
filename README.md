@@ -10,7 +10,7 @@ A 1v1 sniper duel about camouflage and patience. Two people hide on the two side
 
 ### [Download for Windows](../../releases/latest/download/Stillwood.zip)
 
-About 460 MB, free, nothing to install.
+About 461 MB, free, nothing to install.
 
 1. Unzip the whole folder. Do not run the game from inside the zip.
 2. Run `Stillwood.exe`.
@@ -35,6 +35,7 @@ Three rounds win the match. Every round has its own light: a cold morning, noon,
 - **Your hiding place is yours.** Everything you put down shows first where it will stand. Tuck plants from the place itself into your suit, but remember that they wilt.
 - **Lie to them.** A dummy on a string, a head that pops up, a banger, a cord that shakes an empty bush, a mirror that flashes like a lens.
 - **Lying still is no way to win.** Look somewhere else with your trail camera, throw a stone to make them turn, and do not stay too long: a jay finds whoever does not move, and tells the whole forest.
+- **Opponents who hide in more than one way.** Whoever you practise against lies in the leaves, or kneels behind a tree and looks round it when you least expect it.
 - **A body, not a camera.** Lying down takes time, arms get tired, and a rested rifle is a steady one.
 
 ![Somebody stands right behind the crosshair](pictures/scope.jpg)
@@ -43,10 +44,21 @@ Three rounds win the match. Every round has its own light: a cold morning, noon,
 
 ## Playing with a friend
 
-One of you chooses **Duel a friend** and **Host a duel**. The other one types the address the game shows and presses **Join**.
+### Over the internet, with Steam
 
-- **In the same house or on the same network** this works straight away. If Windows asks about the firewall, both of you need to allow the game on private networks.
-- **Over the internet** the address on the screen is not enough by itself. The host has to forward UDP port **7777** in the router and give the friend their public address. A simple invite button is planned.
+Both of you start Steam first and then Stillwood. It is free, and there is nothing to buy or to set up in the router.
+
+1. One of you chooses **Duel a friend**, then **Open a duel**.
+2. If the two of you are friends on Steam, your friend shows up in the list as soon as they open Stillwood. Press **Invite**, and a card appears on their screen.
+3. If not, send them the **code** on the screen in any way you like. They choose **Duel a friend**, type it and press **Join**.
+
+![Inviting a friend](pictures/invite.jpg)
+
+While you play, Steam tells your friends that you are playing *Spacewar*. That is the name of Valve's test program, whose number Stillwood borrows because it has no page of its own in the store.
+
+### On the same network, without Steam
+
+One of you chooses **Duel a friend**, then **Host a duel on the same network**. The other one types the address the game shows and presses **Join**. If Windows asks about the firewall, both of you need to allow the game on private networks.
 
 ## Controls
 
@@ -80,7 +92,8 @@ One of you chooses **Duel a friend** and **Host a duel**. The other one types th
 - **The first start takes a minute or two:** your graphics card prepares the forest once, and a bar shows how far it is. After that the game starts in a few seconds.
 - **Unknown publisher:** Windows may warn you, because the game is home made and not signed. Choose **More info**, then **Run anyway**.
 - **It does not start:** run `Engine\Extras\Redist\en-us\vc_redist.x64.exe` once.
-- **Your friend cannot join:** check that both of you have the same version of the game and that the firewall allows it.
+- **Your friend cannot join:** both of you need the same version of the game. With Steam, a code is good for one duel only: whoever opens a new one gets a new code. On the same network, check that the firewall allows the game.
+- **The game does not see Steam:** close Stillwood, start Steam, sign in, and start Stillwood again.
 
 ## Credits
 
@@ -89,6 +102,7 @@ One of you chooses **Duel a friend** and **Host a duel**. The other one types th
 - Recordings of the forest, steps, birds and more: [BigSoundBank](https://bigsoundbank.com) by Joseph Sardin (CC0)
 - Recordings of the rifle: [Red Library: Guns Misc](https://archive.org/details/Red_Library_Guns_Misc), USC sound effect archive, on the Internet Archive (CC0)
 - Font: Roboto (Apache 2.0). Sound in space: Resonance Audio (Apache 2.0). Both come with Unreal Engine.
+- Playing over the internet: Steamworks by Valve. Stillwood is not made, sponsored or endorsed by Valve.
 
 The sources of every sound are in the `LICENSES` folder.
 
