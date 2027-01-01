@@ -1,8 +1,8 @@
 # Stillwood
 
-**One forest. Two hunters. One shot.**
+**Two hunters. One shot.**
 
-A 1v1 sniper duel about camouflage and patience. Two people hide on the two sides of a wooded valley, and each of them looks for the other. Nothing on the screen tells you where they are. The forest does: a bush that shakes without wind, a twig that breaks, grass that lies flat.
+A 1v1 sniper duel about camouflage and patience. Two people hide on the two sides of a wooded valley or an abandoned farm, and each of them looks for the other. Nothing on the screen tells you where they are. The land does: a bush that shakes without wind, a twig that breaks, grass that lies flat.
 
 ![The forest in winter](pictures/winter.jpg)
 
@@ -10,13 +10,13 @@ A 1v1 sniper duel about camouflage and patience. Two people hide on the two side
 
 ### [Download for Windows](../../releases/latest/download/Stillwood.zip)
 
-About 520 MB, free, nothing to install.
+About 576 MB, free, nothing to install.
 
 1. Unzip the whole folder. Do not run the game from inside the zip.
 2. Run `Stillwood.exe`.
 3. Put on headphones. Half of this game is listening.
 
-New here? Start with **Practice alone**, then **A quiet walk**: the target keeps still and you have all the time you want.
+New here? The game offers you a first round that is explained step by step. It takes about five minutes, and nobody is in a hurry. Later you find it under **How to play**.
 
 ![Building a hiding place](pictures/place.jpg)
 
@@ -24,16 +24,28 @@ New here? Start with **Practice alone**, then **A quiet walk**: the target keeps
 
 ## How a round goes
 
-1. **Look.** You see the valley from above and choose your suit, rifle, lens, one extra and one trick. Summer, autumn and winter ask for different suits, and in winter there are three of them for the snow alone.
+1. **Look.** You see the land from above and choose your suit, rifle, lens, one extra and one trick. Summer, autumn and winter ask for different suits, and in winter there are three of them for the snow alone.
 2. **Build.** You walk to your side and make a hiding place out of branches, a net and whatever grows there. Neither side can see the other yet.
 3. **Duel.** One hit ends the round. A miss tells them where you are.
-4. **Look back.** You see the shot again, and then both paths through the forest from above, with everything you did not notice.
+4. **Look back.** You see the shot again, and then both paths from above, with everything you did not notice.
 
 Three rounds win the match. Every round has its own light: a cold morning, noon, evening, rain or falling snow. Every match has its own season: a green summer, an autumn of gold crowns and brown fern, or a white winter. Choose one in the menu or let the game surprise you.
 
-![Choosing the season](pictures/menu.jpg)
+![Choosing the place and the season](pictures/menu.jpg)
 
 ![The same forest in autumn](pictures/autumn.jpg)
+
+## Two places
+
+**The valley** is a wall of leaves with a brook in the middle. You hide in the green, and you look for the one bush that is wrong.
+
+**The farm** is open land with a few things in it: a stone house with half a roof, a barn with a loft, maize, wheat, an orchard, hay bales, and hedges with gaps. You hide in something, or behind it, and you look at doors, windows and shadows. Anybody can look down a row of maize. And the scarecrows do not move. Usually.
+
+![The farm](pictures/farm.jpg)
+
+![From the loft of the barn](pictures/loft.jpg)
+
+Choose one in the menu or let the game choose. Both come in all three seasons.
 
 ## What makes it different
 
@@ -41,10 +53,12 @@ Three rounds win the match. Every round has its own light: a cold morning, noon,
 - **Winter forgets nothing.** Every step stays in the snow, every breath shows, and a bush you touch loses its white. Walk backwards, wade through the brook, put snow into your mouth.
 - **Colours count.** The opponents you practise against notice a suit that does not go with its place, and they dress for theirs. After the round you see how well both of you chose.
 - **Your hiding place is yours.** Everything you put down shows first where it will stand. Tuck plants from the place itself into your suit, but remember that they wilt. Only holly does not, and it stays green when the rest of the forest turns gold.
-- **Lie to them.** A dummy on a string, a head that pops up, a banger, a cord that shakes an empty bush, a mirror that flashes like a lens.
+- **Lie to them.** A dummy on a string, a head that pops up, a banger, a cord that shakes an empty bush, a mirror that flashes like a lens, a recorder that walks where you are not.
+- **Search with the binoculars, shoot with the rifle.** The binoculars show far more and never flash. The scope does when it looks into the sun, and it takes a moment to change from one to the other.
 - **Lying still is no way to win.** Look somewhere else with your trail camera, throw a stone to make them turn, and do not stay too long: a jay finds whoever does not move, and tells the whole forest.
 - **Opponents who hide in more than one way.** Whoever you practise against lies in the leaves, or kneels behind a tree and looks round it when you least expect it.
 - **You always know whose noise it was.** Yours sound dull and close, and a ring in the corner shows how far they carry. Everything else you hear was somebody else, or the forest.
+- **It remembers your friends.** Rounds, matches, the longest shot: how you stand against each of them is written down on your own computer, and nowhere else.
 - **A body, not a camera.** Lying down takes time, arms get tired, and a rested rifle is a steady one.
 
 ![Taking the camera down in the duel: a ring shows how far the rustling carries](pictures/noise.jpg)
@@ -52,6 +66,8 @@ Three rounds win the match. Every round has its own light: a cold morning, noon,
 ![Somebody stands right behind the crosshair](pictures/scope.jpg)
 
 *Somebody is standing in this picture, right behind the crosshair.*
+
+![Binoculars, seventeen times closer: the scope of somebody in the bush flashes in the sun](pictures/lens.jpg)
 
 ## Playing with a friend
 
@@ -82,7 +98,7 @@ One of you chooses **Duel a friend**, then **Host a duel on the same network**. 
 | Q, E | Hold to lean out to the left or right |
 | Right mouse button | Raise the rifle |
 | Left mouse button | Shoot |
-| B | Binoculars or periscope |
+| B | Binoculars or periscope. The wheel brings the binoculars closer |
 | Middle mouse button | A pencil mark where something looks wrong |
 | 1 to 5 | Take something out of your pack. Left button puts it down, the wheel turns it, right button puts it back |
 | X | Take back what you put up, also during the duel. There it takes three seconds, and so does putting it up again |
@@ -91,6 +107,7 @@ One of you chooses **Duel a friend**, then **Host a duel on the same network**. 
 | G | Pull the string of your trick |
 | T | Hold to look through your trail camera |
 | R | Hold and let go to throw a stone |
+| F3 | Show or hide the pictures a second |
 | Esc | Menu and settings |
 
 ## What you need
