@@ -4,13 +4,13 @@
 
 A 1v1 sniper duel about camouflage and patience. Two people hide on the two sides of a wooded valley, and each of them looks for the other. Nothing on the screen tells you where they are. The forest does: a bush that shakes without wind, a twig that breaks, grass that lies flat.
 
-![The gear screen](pictures/gear.jpg)
+![The forest in autumn](pictures/autumn.jpg)
 
 ## Download
 
 ### [Download for Windows](../../releases/latest/download/Stillwood.zip)
 
-About 461 MB, free, nothing to install.
+About 485 MB, free, nothing to install.
 
 1. Unzip the whole folder. Do not run the game from inside the zip.
 2. Run `Stillwood.exe`.
@@ -20,19 +20,24 @@ New here? Start with **Practice alone**, then **A quiet walk**: the target keeps
 
 ![Building a hiding place](pictures/place.jpg)
 
+![The gear screen](pictures/gear.jpg)
+
 ## How a round goes
 
-1. **Look.** You see the valley from above and choose your suit, rifle, lens, one extra and one trick.
+1. **Look.** You see the valley from above and choose your suit, rifle, lens, one extra and one trick. Summer and autumn ask for different suits.
 2. **Build.** You walk to your side and make a hiding place out of branches, a net and whatever grows there. Neither side can see the other yet.
 3. **Duel.** One hit ends the round. A miss tells them where you are.
 4. **Look back.** You see the shot again, and then both paths through the forest from above, with everything you did not notice.
 
-Three rounds win the match. Every round has its own light: a cold morning, noon, evening, rain.
+Three rounds win the match. Every round has its own light: a cold morning, noon, evening, rain. Every match has its own season: a green summer, or an autumn of gold crowns and brown fern. Choose one in the menu or let the game surprise you.
+
+![Choosing the season](pictures/menu.jpg)
 
 ## What makes it different
 
 - **Every mistake leaves a sign.** Bushes shake, grass stays flat, wet clothes leave marks, birds fly up, breath shows in the cold.
-- **Your hiding place is yours.** Everything you put down shows first where it will stand. Tuck plants from the place itself into your suit, but remember that they wilt.
+- **Colours count.** The opponents you practise against notice a suit that does not go with its place, and they dress for theirs. After the round you see how well both of you chose.
+- **Your hiding place is yours.** Everything you put down shows first where it will stand. Tuck plants from the place itself into your suit, but remember that they wilt. Only holly does not, and it stays green when the rest of the forest turns gold.
 - **Lie to them.** A dummy on a string, a head that pops up, a banger, a cord that shakes an empty bush, a mirror that flashes like a lens.
 - **Lying still is no way to win.** Look somewhere else with your trail camera, throw a stone to make them turn, and do not stay too long: a jay finds whoever does not move, and tells the whole forest.
 - **Opponents who hide in more than one way.** Whoever you practise against lies in the leaves, or kneels behind a tree and looks round it when you least expect it.
