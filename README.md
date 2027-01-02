@@ -2,7 +2,7 @@
 
 **Two hunters. One shot.**
 
-A 1v1 sniper duel about camouflage and patience. Two people hide on the two sides of a wooded valley or an abandoned farm, and each of them looks for the other. Nothing on the screen tells you where they are. The land does: a bush that shakes without wind, a twig that breaks, grass that lies flat.
+A sniper duel about camouflage and patience, one against one or two against two. People hide on the two sides of a wooded valley or an abandoned farm, and look for each other. Nothing on the screen tells you where they are. The land does: a bush that shakes without wind, a twig that breaks, grass that lies flat.
 
 ![The forest in winter](pictures/winter.jpg)
 
@@ -10,7 +10,7 @@ A 1v1 sniper duel about camouflage and patience. Two people hide on the two side
 
 ### [Download for Windows](../../releases/latest/download/Stillwood.zip)
 
-About 576 MB, free, nothing to install.
+About 578 MB, free, nothing to install.
 
 1. Unzip the whole folder. Do not run the game from inside the zip.
 2. Run `Stillwood.exe`.
@@ -47,6 +47,25 @@ Three rounds win the match. Every round has its own light: a cold morning, noon,
 
 Choose one in the menu or let the game choose. Both come in all three seasons.
 
+## Two against two
+
+Somebody is moving in the bush over there. Is that your friend?
+
+- **A bullet does not ask.** It takes a friend as well. Everybody wears a strip of cloth on the arms and across the back, blue on one side and yellow on the other. Look for it before you shoot.
+- **Speak, and be heard.** Hold V and talk: everybody within 25 metres hears you, whoever they are. Crouch to speak low, lie down to whisper.
+- **Or use the radio.** Your partner hears you anywhere. But their speaker can be heard by whoever lies close to them.
+- **The dead do not talk.** Whoever falls sees through their partner's eyes until the round is over, and has to keep quiet. Nobody tells you that your partner fell.
+- **A radio can be taken.** Reach somebody who fell, take theirs, and listen to what is left of their side. They hear a click. They can also lie.
+- **One crate for the two of you.** One big telescope, one trail camera, one of every trick and eight bullets. Who carries what is up to you, and you can hand things over in the field.
+- **One finds them, one shoots.** Whoever sits at the telescope points, and a partner within five metres is told where to look: "Left, 84 metres, low in a bush".
+- **Without a microphone:** six short messages, a paper map that knows only what you have seen or been told, and two taps on the stock.
+
+Four friends, two friends against the machine, or you with a partner played by the machine.
+
+![One crate for two](pictures/crate.jpg)
+
+![Telling your partner something without a word](pictures/signs.jpg)
+
 ## What makes it different
 
 - **Every mistake leaves a sign.** Bushes shake, grass stays flat, wet clothes leave marks, birds fly up, breath shows in the cold.
@@ -81,6 +100,10 @@ Both of you start Steam first and then Stillwood. It is free, and there is nothi
 
 ![Inviting a friend](pictures/invite.jpg)
 
+For two against two choose **2 against 2** before you open the duel. You meet in a room with four seats, where everybody picks a side. Empty seats are played by the machine, and whoever drops out can come back.
+
+![A room for four](pictures/room.jpg)
+
 While you play, Steam tells your friends that you are playing *Spacewar*. That is the name of Valve's test program, whose number Stillwood borrows because it has no page of its own in the store.
 
 ### On the same network, without Steam
@@ -107,14 +130,19 @@ One of you chooses **Duel a friend**, then **Host a duel on the same network**. 
 | G | Pull the string of your trick |
 | T | Hold to look through your trail camera |
 | R | Hold and let go to throw a stone |
-| F3 | Show or hide the pictures a second |
+| V | With a partner: hold to speak |
+| Caps Lock, or a side button of the mouse | With a partner: hold to speak into the radio |
+| Y | With a partner: a short message without speaking |
+| H | Two taps on the stock, heard within 15 metres |
+| M | With a partner: hold to look at your map |
+| J | Hand your partner a bullet, or what you hold in your hand |
 | Esc | Menu and settings |
 
 ## What you need
 
 - Windows 10 or 11, 64-bit. There is no Mac version.
-- A DirectX 12 graphics card, roughly a GTX 1660 Super or better (tested on one). If it does not run smoothly, choose **Faster** under Settings, Picture. Both players always see the same leaves and shadows.
-- Headphones
+- A DirectX 12 graphics card, roughly a GTX 1660 Super or better. On one of those the game keeps to 60 FPS in full HD. On a faster screen and with a stronger card choose **144 FPS** under Settings. If it does not run smoothly, choose the picture **Fast**. Everybody always sees the same bushes.
+- Headphones, and a microphone if you want to talk with your partner
 
 ## If something does not work
 
@@ -122,6 +150,7 @@ One of you chooses **Duel a friend**, then **Host a duel on the same network**. 
 - **Unknown publisher:** Windows may warn you, because the game is home made and not signed. Choose **More info**, then **Run anyway**.
 - **It does not start:** run `Engine\Extras\Redist\en-us\vc_redist.x64.exe` once.
 - **Your friend cannot join:** both of you need the same version of the game. With Steam, a code is good for one duel only: whoever opens a new one gets a new code. On the same network, check that the firewall allows the game.
+- **Your partner does not hear you:** look at **Talking with your partner** under Settings and say something. The bar should be green most of the time. Windows also has to let the game use the microphone (Windows settings, Privacy, Microphone).
 - **The game does not see Steam:** close Stillwood, start Steam, sign in, and start Stillwood again.
 
 ## Credits
